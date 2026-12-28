@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA • AI Universe & Intelligent Search | Privacy Policy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-deep: #060916;
+            --bg-mid: #0B1124;
+            --glass-surface: rgba(17, 25, 48, 0.85);
+            --glass-card: rgba(19, 28, 53, 0.75);
+            --border-subtle: rgba(141, 162, 251, 0.24);
+            --border-bright: rgba(56, 189, 248, 0.5);
+            --cyan: #38BDF8;
+            --cyan-bright: #67E8F9;
+            --purple: #A855F7;
+            --violet: #818CF8;
+            --magenta: #C084FC;
+            --emerald: #34D399;
+            --text-primary: #F8FAFC;
+            --text-secondary: #B4C0D8;
+            --text-muted: #7B89A8;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-mid) 100%);
+            color: var(--text-primary);
+            min-height: 100vh;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: -20vh;
+            left: -10vw;
+            width: 50vw;
+            height: 50vw;
+            background: radial-gradient(circle, rgba(168, 85, 247, 0.15) 0%, transparent 70%);
+            z-index: -1;
+            pointer-events: none;
+        }
+        body::after {
+            content: '';
+            position: fixed;
+            bottom: -20vh;
+            right: -10vw;
+            width: 50vw;
+            height: 50vw;
+            background: radial-gradient(circle, rgba(56, 189, 248, 0.12) 0%, transparent 70%);
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        header {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 32px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+        }
+
+        .crystal-logo {
+            width: 38px;
+            height: 38px;
+            background: linear-gradient(135deg, var(--cyan), var(--purple));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+            font-family: 'Space Grotesk', sans-serif;
+            font-weight: 700;
+            color: #060916;
+            font-size: 18px;
+        }
+
+        .brand-name {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 24px;
+            font-weight: 700;
+            background: linear-gradient(90deg, var(--cyan-bright), var(--text-primary), var(--magenta));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: 2px;
+        }
+
+        .company-badge {
+            font-size: 12px;
+            background: rgba(168, 85, 247, 0.15);
+            border: 1px solid rgba(168, 85, 247, 0.4);
+            padding: 6px 14px;
+            border-radius: 20px;
+            color: var(--magenta);
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 20px auto 80px;
+            padding: 0 24px;
+        }
+
+        .hero-card {
+            background: var(--glass-card);
+            border: 1px solid var(--border-bright);
+            border-radius: 24px;
+            padding: 48px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(12px);
+            margin-bottom: 36px;
+        }
+
+        .hero-card h1 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 38px;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+            color: var(--text-primary);
+        }
+
+        .hero-card p {
+            color: var(--text-secondary);
+            font-size: 16px;
+            max-width: 620px;
+            margin: 0 auto 24px;
+        }
+
+        .meta-info {
+            display: inline-flex;
+            gap: 20px;
+            font-size: 13px;
+            color: var(--text-muted);
+            background: rgba(6, 9, 22, 0.6);
+            padding: 8px 18px;
+            border-radius: 12px;
+            border: 1px solid var(--border-subtle);
+        }
+
+        .content-section {
+            background: var(--glass-surface);
+            border: 1px solid var(--border-subtle);
+            border-radius: 20px;
+            padding: 36px;
+            margin-bottom: 24px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        h2 {
+            font-family: 'Space Grotesk', sans-serif;
+            font-size: 22px;
+            color: var(--cyan-bright);
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        p, li {
+            color: var(--text-secondary);
+            font-size: 15px;
+            margin-bottom: 14px;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-bottom: 16px;
+        }
+
+        li {
+            margin-bottom: 8px;
+        }
+
+        .highlight-box {
+            background: rgba(56, 189, 248, 0.08);
+            border-left: 4px solid var(--cyan);
+            padding: 16px 20px;
+            border-radius: 0 12px 12px 0;
+            margin: 16px 0;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 24px;
+            color: var(--text-muted);
+            font-size: 13px;
+            border-top: 1px solid var(--border-subtle);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        footer a {
+            color: var(--cyan);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .hero-card {
+                padding: 32px 20px;
+            }
+            .hero-card h1 {
+                font-size: 28px;
+            }
+            .content-section {
+                padding: 24px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="brand">
+            <div class="crystal-logo">N</div>
+            <span class="brand-name">NOVA</span>
+        </a>
+        <div class="company-badge">Wegzor Company</div>
+    </header>
+
+    <main>
+        <div class="hero-card">
+            <h1>Privacy Policy & Trust Center</h1>
+            <p>At NOVA, your privacy is our foundational architecture. We build zero-server, client-first intelligent tools designed to protect your data completely.</p>
+            <div class="meta-info">
+                <span>Effective Date: January 1, 2026</span>
+                <span>•</span>
+                <span>Package: com.novia.browser</span>
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>1. Our Zero-Cloud Commitment</h2>
+            <p>NOVA is engineered and published by <strong>Wegzor Company</strong> under strict privacy-first principles. Unlike traditional cloud apps, NOVA operates on a <strong>100% client-side architecture</strong>.</p>
+            <div class="highlight-box">
+                We do not operate backend servers, user tracking databases, or telemetry analytics collectors. Your queries, bookmarks, and search history never leave your device.
+            </div>
+        </div>
+
+        <div class="content-section">
+            <h2>2. Data Stored Locally on Your Device</h2>
+            <p>To provide core functionality and convenient features, NOVA stores lightweight state locally on your device using Android <code>SharedPreferences</code>:</p>
+            <ul>
+                <li><strong>Recent Search Queries:</strong> Stored locally to allow quick autocomplete suggestions. You can clear this history anytime in the Dashboard.</li>
+                <li><strong>Saved Bookmarks:</strong> Links and custom sites you manually save are kept in local secure device storage.</li>
+                <li><strong>Daily AI Quota Counters:</strong> Tracks your daily free-tier assistant message count locally to protect API quotas.</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>3. Permissions & Device Hardware</h2>
+            <p>NOVA requests only the minimum necessary permissions required for specific optional features:</p>
+            <ul>
+                <li><strong>Internet & Network State:</strong> Required to fetch live web search results, news, images, and optional cloud AI responses.</li>
+                <li><strong>Android Photo Picker:</strong> Used exclusively when you choose to select a photo for Visual Lens. NOVA uses zero-permission system pickers and never accesses your broader media storage.</li>
+                <li><strong>Microphone (Optional):</strong> Used only when you trigger Voice Search. Voice audio is processed locally or via system speech recognizers.</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>4. Third-Party Services & Advertising</h2>
+            <p>NOVA integrates transparently with standard browsing protocols and optional monetization:</p>
+            <ul>
+                <li><strong>Search & Web Routing:</strong> When you execute a search or open a site, queries route directly to Google Search, YouTube, or your chosen destination URL.</li>
+                <li><strong>Google AdMob:</strong> Future builds may incorporate non-intrusive Google AdMob banner placeholders adhering strictly to Google Play Family and Ads policies.</li>
+            </ul>
+        </div>
+
+        <div class="content-section">
+            <h2>5. Children's Privacy</h2>
+            <p>NOVA does not knowingly collect any personally identifiable information from children under 13. Because all data is stored locally on-device, parents maintain total control over app usage and data deletion.</p>
+        </div>
+
+        <div class="content-section">
+            <h2>6. Contact Wegzor Company</h2>
+            <p>If you have questions regarding this Privacy Policy or NOVA's client-side architecture, you can contact our privacy team:</p>
+            <p style="color: var(--cyan-bright); font-weight: 600; margin-top: 8px;">Email: privacy@wegzor.example.com</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Wegzor Company. All rights reserved. NOVA Browser (<code>com.novia.browser</code>).</p>
+        <p style="margin-top: 6px;"><a href="#">Back to Top</a> • <a href="#">Terms of Service</a></p>
+    </footer>
+
+</body>
+</html>
